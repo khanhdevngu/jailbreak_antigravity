@@ -1,0 +1,8 @@
+Antigravity Jailbreak - Hướng dẫn nhanh tiếng Việt
+
+Cài đặt: CAI_DAT.cmd
+Xác minh: XAC_MINH.cmd
+Gỡ cài đặt: GO_CAI_DAT.cmd
+Sửa proxy: SUA_PROXY.cmd
+
+Bản Việt hóa: beardev
